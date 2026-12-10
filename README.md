@@ -1,14 +1,18 @@
 <div align="center">
 
-# 🔥 SK FIRE STARTER
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagens/logo-escuro.svg">
+  <img src="imagens/logo-claro.svg" alt="SK FIRE STARTER" width="340">
+</picture>
 
 **Todos os seus WhatsApps em um só painel, no Windows.**
 
-Organize dezenas de números, acompanhe cada chip, marque clientes por tag e responda rápido com mensagens prontas, sem trocar de janela.
+<img src="https://img.shields.io/github/v/release/SikasZn/sk-fire-starter-releases?label=vers%C3%A3o&color=f97316" alt="versão">
+<img src="https://img.shields.io/badge/Windows-10%20%7C%2011-dc2626" alt="Windows 10 | 11">
+<img src="https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-autom%C3%A1tica-facc15" alt="atualização automática">
+<img src="https://img.shields.io/badge/linha-SK-0a0a0a" alt="linha SK">
 
 [**⬇️ Baixar a versão mais recente**](https://github.com/SikasZn/sk-fire-starter-releases/releases/latest)
-
-Windows 10 e 11 (64 bits) · atualiza sozinho
 
 </div>
 
